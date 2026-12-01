@@ -37,6 +37,7 @@
 
 ## Projects
 
+- 💹 **[kumo](https://github.com/MisbahAN/kumo)** - native macOS chart and backtester for Smart Money strategies
 - 📱 **[juno](https://github.com/MisbahAN/juno)** - your dev machine, but in your pocket
 - 🗺️ **[archmap](https://github.com/MisbahAN/archmap)** - for when you open a repo and have no idea what's going on
 - 🕸️ **[Six-Degrees-of-Scientific-Discovery](https://github.com/MisbahAN/Six-Degrees-of-Scientific-Discovery)** - shortest conceptual “path” between two scientific ideas
