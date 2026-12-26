@@ -5,7 +5,7 @@
 
 <!-- roles -->
 <p align="center">
-  SWE intern @ Microsoft
+  Software Engineer・prev @ 2x Microsoft, AltaML
 </p>
 
 <!-- cat, capy, bunny on the same row -->
