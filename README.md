@@ -32,7 +32,7 @@
 - 4th year computer/software engineer
 - into backend, infra, and overall system architecture
 - attend a lot of hackathons (Hack The North x2, Hack The 6ix, nwHacks, HackEd, natHacks..)
-- previously mentored 13 students, from freshmen to seniors
+- previously mentored 15 students, from freshmen to seniors
 - cats, capybaras, bunnies
 
 ## Projects
